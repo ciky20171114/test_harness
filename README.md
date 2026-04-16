@@ -77,6 +77,8 @@ Auto re-run triggers on TYPE-1 and TYPE-3 (high confidence) fixes, max 2 rounds 
 
 ## Prerequisites
 
+Helix is a workflow layer on top of [Midscene.js](https://github.com/web-infra-dev/midscene). You need Midscene installed and configured before running any pipeline.
+
 - Node.js 18+
 - [`@midscene/cli`](https://midscenejs.com) — `npm i -g @midscene/cli`
 - An AI model key: `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`
@@ -141,6 +143,26 @@ midscene_run/
 ## How to Contribute
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## Acknowledgements
+
+Helix is built on top of **[Midscene.js](https://github.com/web-infra-dev/midscene)** — an AI-powered, vision-driven UI automation framework by Bytedance. All test script generation, execution, and report parsing in Helix depend on Midscene's CLI and APIs.
+
+Midscene.js is licensed under the [MIT License](https://github.com/web-infra-dev/midscene/blob/main/LICENSE). Copyright (c) 2024-present Bytedance, Inc. and its affiliates.
+
+If you use Helix in research or a project that builds on Midscene's capabilities, please also cite Midscene.js per their request:
+
+```bibtex
+@software{Midscene.js,
+  author = {Xiao Zhou, Tao Yu, YiBing Lin},
+  title = {Midscene.js: Your AI Operator for Web, Android, iOS, Automation & Testing.},
+  year = {2025},
+  publisher = {GitHub},
+  url = {https://github.com/web-infra-dev/midscene}
+}
+```
 
 ---
 
